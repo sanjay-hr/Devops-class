@@ -1,0 +1,25 @@
+total 20
+drwxrwxr-x 2 ubuntu ubuntu 4096 Dec  1 16:03 archive
+drwxrwxr-x 2 ubuntu ubuntu 4096 Dec  1 15:58 incoming
+drwxrwxr-x 3 ubuntu ubuntu 4096 Dec  1 16:01 logs
+drwxrwxr-x 2 ubuntu ubuntu 4096 Dec  1 16:04 reports
+drwxrwxr-x 2 ubuntu ubuntu 4096 Dec  1 15:57 tools
+2026-11-20 09:10 ubuntu web01 success
+2026-11-21 09:30 Ubuntu web02 failed
+2026-11-22 10:00 linux db01 success
+2026-11-23 11:15 ubuntu web03 failed
+2026-11-24 12:20 Linux api01 success
+2026-11-25 13:25 ubuntu web04 success
+2026-11-26 14:40 ec2 worker01 failed
+2026-11-27 15:50 ubuntu api02 success
+2026-11-28 16:00 DevOps web05 success
+2026-11-29 17:10 devops web06 failed
+
+2026-11-30 18:30 linux db02 success
+total 20
+drwxrwxr-x 2 ubuntu ubuntu 4096 Dec  1 16:03 archive
+drwxrwxr-x 2 ubuntu ubuntu 4096 Dec  1 15:58 incoming
+drwxrwxr-x 3 ubuntu ubuntu 4096 Dec  1 16:01 logs
+drwxrwxr-x 2 ubuntu ubuntu 4096 Dec  1 16:04 reports
+drwxrwxr-x 2 ubuntu ubuntu 4096 Dec  1 15:57 tools
+5

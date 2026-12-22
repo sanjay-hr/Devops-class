@@ -1,0 +1,156 @@
+    1  ls
+    2  mkdir -p folder1 folder2 folder3 folder4
+    3  ls
+    4  cd folder1
+    5  touch file1
+    6  cd ../
+    7  exit
+    8  ls
+    9  cd folder1
+   10  ls
+   11  cat file1
+   12  mkdir -p ~/linux-practice/{incoming,logs,archive,reports,tools}
+   13  cd ~/linux-practice/
+   14  pwd
+   15  clear
+   16  history 
+   17  touch incoming/deploy.log incoming/Deploy.LOG incoming/notes.txt
+   18  mkdir logs archive reports
+   19  mkdir -p logs/2026/December
+   20  ls
+   21  ls -a
+   22  ls -lt
+   23  ls -lrt
+   24  ls ~/linux-practice/logs/
+   25  cd logs/
+   26  pwd
+   27  cd ../
+   28  cd logs/2026/December/
+   29  pwd
+   30  cd ../../
+   31  pwd
+   32  vi deployements.txt
+   33  cat deployements.txt 
+   34  tac deployements.txt 
+   35  cd ../..
+   36  ls
+   37  cd linux-practice/
+   38  cp logs/deployements.txt archive/deployments-copy.txt
+   39  ls archive/
+   40  mv archive/deployments-copy.txt archive/deployments-backup.txt
+   41  ls archive/
+   42  df -h
+   43  df -h .
+   44  du -sh .
+   45  du -sh *
+   46  du -sh logs/deployements.txt 
+   47  free
+   48  ls -l > reports/listing.txt
+   49  cat reports/listing.txt 
+   50  cat logs/deployements.txt >> reports/listing.txt 
+   51  ls -l >>reports/listing.txt 
+   52  cat reports/listing.txt 
+   53  wc logs/deployements.txt 
+   54  wc -l logs/deployements.txt 
+   55  wc -c logs/deployements.txt 
+   56  wc -w logs/deployements.txt 
+   57  head reports/listing.txt 
+   58  tail reports/listing.txt 
+   59  head -5 reports/listing.txt 
+   60  tail -3 reports/listing.txt 
+   61  head -6 reports/listing.txt | tail -1 
+   62  head -10 logs/deployements.txt | tail -1 | wc -w >> reports/listing.txt 
+   63  cat reports/listing.txt 
+   64  grep ubuntu logs/deployements.txt 
+   65  grep -i ubunut logs/deployements.txt 
+   66  grep -i ubuntu logs/deployements.txt 
+   67  grep -i -e ubuntu -e linux logs/deployements.txt 
+   68  grep -c failed logs/deployements.txt 
+   69  grep '^2026' logs/deployements.txt 
+   70  grep '2026$' logs/deployements.txt 
+   71  grep 'success$' logs/deployements.txt 
+   72  grep -v success logs/deployements.txt 
+   73  grep -l -r success logs/deployements.txt 
+   74  grep -L -r success logs/deployements.txt 
+   75  grep -n failed logs/deployements.txt 
+   76  grep '^$' logs/deployements.txt 
+   77  grep -c '^$' logs/deployements.txt 
+   78  sed 's/ubuntu/linux/g' logs/deployements.txt 
+   79  cp logs/deployements.txt logs/deployements-edit.txt
+   80  sed -i 's/ubuntu/linux/g' logs/deployements-edit.txt 
+   81  sed -i '6s/linux/ubuntu/1' logs/deployements-edit.txt 
+   82  sed -n '6p' logs/deployements-edit.txt 
+   83  sed -n '1,6p' logs/deployements-edit.txt 
+   84  sed -n '1p;6p' logs/deployements-edit.txt 
+   85  sed -i '6s/Linux/ubuntu/2Ig' logs/deployements-edit.txt 
+   86  sed -i '$s/linux/windows/Ig' logs/deployements-edit.txt 
+   87  sed -i 's/ubuntu//Ig' logs/deployements-edit.txt 
+   88  sed '1,6p' logs/deployements-edit.txt 
+   89  sed -n '1,6p' logs/deployements-edit.txt 
+   90  sed -i '5d' logs/deployements-edit.txt 
+   91  cp logs/deployements-edit.txt logs/deployements-cleanup.txt
+   92  cat logs/deployements-cleanup.txt 
+   93  wc -l logs/deployements-cleanup.txt 
+   94  sed -i '1,2d' logs/deployements-cleanup.txt 
+   95  wc -l logs/deployements-cleanup.txt 
+   96  sed '/ec2/d' logs/deployements-cleanup.txt 
+   97  sed -i '/ec2/d' logs/deployements-cleanup.txt 
+   98  wc -l logs/deployements-cleanup.txt 
+   99  sed -i '/^$/d' logs/deployements-cleanup.txt 
+  100  wc -l logs/deployements-cleanup.txt 
+  101  find .
+  102  find . -name deployments.txt
+  103  find . -name deployment.txt
+  104  find . -iname deployment.txt
+  105  find . -iname deploy.log
+  106  find . -type f -name empty
+  107  find . -type f -name deploy
+  108  find . -type f -iname deploy
+  109  find . -type f -iname deploy.log
+  110  find . -type d -iname archive
+  111  find . -type f ! -name empty
+  112  find . -type f -mmin -10
+  113  find . -type f -mmin +10
+  114  find . -type f -size 10k
+  115  find . -type f -size +10k
+  116  find . -type f -size +2k
+  117  find . -type f -size +1k
+  118  find . -type f -size -1k
+  119  find . -type f -perm 777
+  120  find . -type f -perm 754
+  121  find . -type f -perm 664
+  122  find . -type f ! -perm 777
+  123  cp logs/deployements.txt logs/deployements-spaced.txt
+  124  cut -d ' ' -f1 logs/deployements-spaced.txt 
+  125  cut -d ' ' -f1,3 logs/deployements-spaced.txt 
+  126  cut -d ' ' -f1-3 logs/deployements-spaced.txt 
+  127  awk -F ' ''{print $1}' logs/deployements-spaced.txt 
+  128  awk -F ' ' '{print $1}' logs/deployements-spaced.txt 
+  129  awk -F ' ' '{print $1,$3}' logs/deployements-spaced.txt 
+  130  awk -F ' ' '{print $0}' logs/deployements-spaced.txt 
+  131  awk -F ' ' 'NR==1 {print $0}' logs/deployements-spaced.txt 
+  132  awk -F ' ' 'NF==1 {print $0}' logs/deployements-spaced.txt 
+  133  awk -F ' ' 'NR==2 {print $3}' logs/deployements-spaced.txt 
+  134  awk -F ' ' 'NR==2 {print $3,$4}' logs/deployements-spaced.txt 
+  135* awk -F ' ' 'NR==2 {print $35}' logs/deployements-spaced.txt 
+  136  awk -F ' ' 'NR>2 {print $3,$4}' logs/deployements-spaced.txt 
+  137  awk -F ' ' 'NR>=2 && NR<=3 {print $3}' logs/deployements-spaced.txt 
+  138  awk -F ' ' '/failed/ {print $0}' logs/deployements-spaced.txt 
+  139  chmod 777 reports/listing.txt 
+  140  ls -l reports/listing.txt 
+  141  ls -l logs/deployements.txt 
+  142  lsb_release -a
+  143  uname 
+  144  uname -a
+  145  uname -v
+  146  uname -srv
+  147  hostname
+  148  whoami
+  149  cat /etc/os-release
+  150  sudo adduser trainee
+  151  sudo chown trainee:trainee reports/listing.txt 
+  152  su -trainee
+  153  su - trainee
+  154  hostory
+  155  history
+  156  history > commands.txt
